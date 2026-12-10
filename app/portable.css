@@ -1,0 +1,8 @@
+/* Local import replaces vendor data sources in the public edition. */
+#baseUrl,#loadBase,#refreshBase,#baseSourcePicker,#baseResumePreview,
+.data-card > .hint,.data-actions .switch,#manualJobs,.brand-order-tools{display:none!important}
+#localJobImport{margin:12px 0;padding:12px;border:1px solid var(--line,#d9e2da);border-radius:12px;background:var(--card,#fffdf6)}
+#localJobImport h3{margin:0 0 6px;font-size:14px}
+#localJobImport textarea{width:100%;min-height:96px;font-family:ui-monospace,Menlo,monospace;font-size:12px;resize:vertical}
+#localJobImport .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+#localJobMessage{margin:8px 0 0;font-size:12px;color:var(--muted,#6b7a6f);overflow-wrap:anywhere}

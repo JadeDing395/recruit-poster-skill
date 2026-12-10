@@ -1,0 +1,11 @@
+[
+  {"brand":"星海工作室","category":"研发大类","title":"前端开发工程师","urgent":true},
+  {"brand":"星海工作室","category":"研发大类","title":"服务端开发工程师"},
+  {"brand":"星海工作室","category":"设计大类","title":"角色原画设计师","urgent":true},
+  {"brand":"星海工作室","category":"设计大类","title":"UI 设计师"},
+  {"brand":"星海工作室","category":"策划大类","title":"系统策划"},
+  {"brand":"像素工坊","category":"研发大类","title":"客户端开发工程师"},
+  {"brand":"像素工坊","category":"产品大类","title":"产品经理","urgent":true},
+  {"brand":"像素工坊","category":"运营大类","title":"社区运营","jd":"负责社区内容与活动策划"},
+  {"brand":"像素工坊","category":"市场大类","title":"市场推广专员"}
+]
